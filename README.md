@@ -45,7 +45,4 @@ Para garantir a transparência:
 
 | Início | Configurações | Perfil |
 |:---:|:---:|:---:|
-| ![Início](<img width="1440" height="810" alt="image" src="https://github.com/user-attachments/assets/2310f8e7-db92-425a-a24c-19190098dcde" />
-) | ![Configurações](<img width="1440" height="810" alt="image" src="https://github.com/user-attachments/assets/5d8a2eae-a277-415b-aa0b-497d9f7149b2" />
-) | ![Perfil](<img width="1440" height="810" alt="image" src="https://github.com/user-attachments/assets/66e1d84c-50bf-4959-bb5a-f12c3ade5b6b" />
-) |
+| <img src="https://github.com/user-attachments/assets/2310f8e7-db92-425a-a24c-19190098dcde" width="1440" height="810" alt="Início"> | <img src="https://github.com/user-attachments/assets/5d8a2eae-a277-415b-aa0b-497d9f7149b2" width="1440" height="810" alt="Configurações"> | <img src="https://github.com/user-attachments/assets/66e1d84c-50bf-4959-bb5a-f12c3ade5b6b" width="1440" height="810" alt="Perfil"> |
